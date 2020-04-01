@@ -17,7 +17,7 @@ python3.7及以上版本，出于安全考虑，openssl版本必须是openssl1.0
 ## 安装python
 **下载python版本**<br>从[python官网下载](https://www.python.org/downloads/source/)相应版本的python源码包，下载完成后解压<br>`tar xvJf Python-3.7.3.tar.xz`<br>
 
-**安装python**<br>`cd Python-3.7.3`<br>`./configure --prefix=/usr/local/python37 --with-openssl=/usr/local/openssl --with-ssl=/usr/local/openssl`<br>`make`<br>`make install`<br>
+**安装python**<br>`cd Python-3.7.3`<br>`./configure --prefix=/usr/local/python37 --with-openssl=/usr/local/openssl --with-ssl=/usr/local/openssl --enable-shared`<br>`make`<br>`make install`<br>
 如果`_ctypes`编译报错或出现`ModuleNotFoundError: No module named '_ctypes'`，原因是缺少依赖包libffi-devel。<br>`yum install libffi-devel -y` 即可解决。<br>然后重新运行`make` 和 `make install`。<br>
  
  **创建软连接**<br>
